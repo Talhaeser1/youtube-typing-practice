@@ -1,3 +1,19 @@
+# YouTube Typing Practice (Chrome Extension)
+
+A Chrome extension for typing practice on the subtitles of any YouTube video. The current subtitle line appears on a transparent overlay, and the video pauses until the line has been typed.
+- Correct and incorrect characters are highlighted.
+- Case and punctuation are ignored, and Turkish characters are handled correctly.
+- A session summary reports words per minute, accuracy and the most frequently mistyped characters.
+- There is no build step and there are no dependencies. All data stays in the browser.
+
+**Status:** Version 1.1.0. The automated tests pass; the extension has not yet been checked manually in a real browser. Subtitle retrieval relies on undocumented YouTube behaviour and may break if YouTube changes.
+
+**Install:** load the folder as an unpacked extension at `chrome://extensions`. **Shortcut:** Alt+Y. **Tests:** `node test/run.js`.
+
+The detailed documentation below is in Turkish.
+
+---
+
 # YouTube Yazma Pratiği
 
 YouTube videosu izlerken altyazıyı, videonun üzerindeki şeffaf bir katmanda yazarak hızlı yazma pratiği yapmanı sağlayan bir Chrome eklentisi.
